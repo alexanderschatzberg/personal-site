@@ -170,29 +170,6 @@ img { max-width: 100%; display: block; }
   font-size: 13px;
 }
 
-/* ---------- Essay cards ---------- */
-.essay-list { display: flex; flex-direction: column; gap: 10px; }
-.essay-card {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 24px;
-  padding: 14px 18px;
-  background: var(--card);
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  transition: border-color 0.15s;
-}
-.essay-card:hover { border-color: var(--fg); }
-.essay-card-text { display: flex; flex-direction: column; min-width: 0; }
-.essay-card-title { font-weight: 500; }
-.essay-card-subtitle { color: var(--muted); }
-.essay-card time { color: var(--muted); white-space: nowrap; }
-.draft-tag { color: var(--muted); font-weight: 400; }
-@media (max-width: 560px) {
-  .essay-card { flex-direction: column-reverse; gap: 4px; }
-}
-
 /* ---------- Photos ---------- */
 .photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .photo img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 4px; }

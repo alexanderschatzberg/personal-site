@@ -2,11 +2,6 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 
 const showDrafts = import.meta.env.DEV;
 
-export async function getEssays() {
-  const all = await getCollection('writing', ({ data }) => showDrafts || !data.draft);
-  return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-}
-
 export async function getProjects() {
   const all = await getCollection('projects', ({ data }) => showDrafts || !data.draft);
   const time = (p: CollectionEntry<'projects'>) => p.data.date?.getTime() ?? -Infinity;

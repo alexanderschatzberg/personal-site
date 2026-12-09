@@ -10,5 +10,9 @@
       "source": "projects/**/*.@(glb|gltf|bin|hdr|ktx2|exr|jpg|png|webp|avif|mp4)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
     }
+  ],
+  "redirects": [
+    { "source": "writing", "destination": "https://mcschatz.xyz/Home", "type": 301 },
+    { "source": "writing/**", "destination": "https://mcschatz.xyz/Home", "type": 301 }
   ]
 }

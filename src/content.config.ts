@@ -2,18 +2,6 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-// Essays: one .md file per post in src/content/writing/
-const writing = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/writing' }),
-  schema: z.object({
-    title: z.string(),
-    subtitle: z.string().optional(),
-    date: z.coerce.date(),
-    // Drafts show up in `npm run dev` but are left out of the built site.
-    draft: z.boolean().default(false),
-  }),
-});
-
 // Projects: one .md file per project in src/content/projects/
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
@@ -38,4 +26,4 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { writing, projects };
+export const collections = { projects };
