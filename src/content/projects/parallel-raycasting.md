@@ -11,4 +11,4 @@ The scene is just a PNG. White pixels are open space and black pixels are walls.
 
 I wrote it three ways. The sequential version goes pixel by pixel and light by light. The light-parallel version hands each thread a few of the lights to render over the whole image, and the row-parallel version gives each thread a band of rows to do with every light.
 
-Rows won. Splitting up the lights only keeps every core busy when there are at least as many lights as threads, and with fewer lights some threads just sit there. Splitting up rows doesn't care how many lights there are. Once the light count reaches the thread count, the two end up about even.
+Rows turned out to be the fastest. Splitting up the lights only keeps every core busy when there are at least as many lights as threads, and with fewer lights some threads just sit there. Splitting up rows doesn't care how many lights there are. Once the light count reaches the thread count, the two end up about even.

@@ -8,8 +8,6 @@ url: https://github.com/alexanderschatzberg/learn-vault
 date: 2026-10-27
 ---
 
-Tell it what you want to understand and it starts by asking you questions. Your answers, how sure you are and your reasoning show it where your understanding stops. From there it writes a plan to your goal and teaches one step at a time. You make a prediction, get the explanation, then answer a check question before anything gets built on top of it. If a diagram or an interactive 3D demo would help, it makes one.
-
 Every idea you learn becomes a note. Each note links to the notes it depends on, so over a few sessions Obsidian's graph view fills in with how it all connects. Ideas also go on a spaced-review schedule (1, 3, 7, 16, then 37 days out), and `/review` runs through whatever is due.
 
 `/learn` handles a single goal and `/course` a whole subject over weeks, with a roadmap of units and a warm-up on old material each time. There's also `/practice`, which gives you problems where you have to come up with the right idea yourself, and `/import`, which turns your existing notes and PDFs into the same kind of linked notes.
