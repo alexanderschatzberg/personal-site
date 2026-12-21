@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="hardware-studio">
+  <rect width="128" height="128" rx="28" fill="#1F2430"/>
+  <rect x="22" y="30" width="84" height="68" rx="6" fill="none" stroke="#6B7280" stroke-width="2.5"/>
+  <circle cx="30" cy="38" r="3" fill="#6B7280"/>
+  <circle cx="98" cy="38" r="3" fill="#6B7280"/>
+  <circle cx="30" cy="90" r="3" fill="#6B7280"/>
+  <circle cx="98" cy="90" r="3" fill="#6B7280"/>
+  <g stroke="#9AA1AB" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <polyline points="54,56 42,56 42,46"/>
+    <polyline points="54,72 42,72 42,82"/>
+    <polyline points="74,56 86,56 86,46"/>
+    <polyline points="74,72 86,72 86,82"/>
+  </g>
+  <circle cx="42" cy="46" r="3.5" fill="#F5F2EA"/>
+  <circle cx="42" cy="82" r="3.5" fill="#F5F2EA"/>
+  <circle cx="86" cy="46" r="3.5" fill="#F5F2EA"/>
+  <circle cx="86" cy="82" r="3.5" fill="#F5F2EA"/>
+  <rect x="54" y="50" width="20" height="28" rx="3" fill="#A78BFA"/>
+</svg>

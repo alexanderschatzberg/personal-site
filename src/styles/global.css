@@ -128,11 +128,17 @@ img { max-width: 100%; display: block; }
 }
 
 /* ---------- Project cards ---------- */
-/* One project per row, full width, newest at the top. */
+/* Three small cards per row, newest first; the page scrolls down through the rows. */
 .project-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+@media (max-width: 720px) {
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 440px) {
+  .project-grid { grid-template-columns: 1fr; }
 }
 .project-card {
   position: relative;
@@ -152,12 +158,15 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--rule);
 }
 .project-card img.fit-contain { object-fit: contain; padding: 10% 25%; background: var(--code); }
-.project-card-text { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 6px; }
-.project-card h2 { margin: 0; font-size: 16px; font-weight: 500; }
+.project-card-text { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; }
+.project-card h2 { margin: 0; font-size: 15px; font-weight: 500; }
 /* Makes the whole card clickable when it has a link */
 .project-card h2 a::after { content: ''; position: absolute; inset: 0; }
-.project-card p { margin: 0; color: var(--muted); }
-.project-card time { color: var(--muted); font-size: 13px; }
+.project-card p {
+  margin: 0; color: var(--muted); font-size: 13px; line-height: 1.45;
+  display: -webkit-box; -webkit-line-clamp: 4; line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+}
+.project-card time { color: var(--muted); font-size: 12px; }
 /* Sit above the title's stretched link so they stay clickable. */
 .project-card p a { position: relative; z-index: 1; color: var(--fg); }
 
